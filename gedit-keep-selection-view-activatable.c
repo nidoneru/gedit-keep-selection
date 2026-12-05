@@ -57,6 +57,21 @@ gedit_keep_selection_keep_only (
 		GTK_TEXT_VIEW (view)
 	);
 
+	/*
+	 * 読み取り専用の文書は変更しません。
+	 *
+	 * GtkTextBufferへのプログラム的な削除はビューの
+	 * editable状態に依存しないため、ここで明示的に確認します。
+	 * geditは読み取り専用ファイルではビューのeditableを
+	 * FALSEにするため、この確認で読み取り専用も弾けます。
+	 */
+	if (!gtk_text_view_get_editable (
+		    GTK_TEXT_VIEW (view)
+	    ))
+	{
+		return;
+	}
+
 	if (!gtk_text_buffer_get_selection_bounds (
 		    buffer,
 		    &selection_start,
@@ -214,7 +229,8 @@ populate_popup_cb (
 
 	gtk_widget_set_sensitive (
 		item,
-		has_selection
+		has_selection &&
+		gtk_text_view_get_editable (text_view)
 	);
 
 	g_signal_connect_object (
