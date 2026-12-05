@@ -1,0 +1,23 @@
+# Japanese translations for gedit-keep-selection.
+# Copyright (C) 2026 にどねるzzZ
+# This file is distributed under the same license as the
+# gedit-keep-selection package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gedit-keep-selection\n"
+"Report-Msgid-Bugs-To: "
+"https://github.com/nidoneru/gedit-keep-selection/issues\n"
+"POT-Creation-Date: 2026-12-05 00:00+0900\n"
+"PO-Revision-Date: 2026-12-05 00:00+0900\n"
+"Last-Translator: にどねるzzZ\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: gedit-keep-selection-view-activatable.c
+msgid "Keep Selection"
+msgstr "選択範囲だけ残す"
