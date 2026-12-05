@@ -146,6 +146,7 @@ gedit_keep_selection_app_activatable_class_finalize (
 	GeditKeepSelectionAppActivatableClass *klass
 )
 {
+	(void) klass;
 }
 
 static void
