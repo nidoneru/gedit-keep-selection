@@ -6,14 +6,10 @@
 
 G_BEGIN_DECLS
 
-#define GETTEXT_PACKAGE "gedit-keep-selection"
-
-#define _(String) \
-	g_dgettext (GETTEXT_PACKAGE, String)
-
-#define N_(String) (String)
-
-void
-gedit_keep_selection_init_i18n (void);
+const gchar *
+gedit_keep_selection_translate (
+	const gchar *english,
+	const gchar *japanese
+);
 
 G_END_DECLS

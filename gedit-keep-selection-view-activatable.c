@@ -224,7 +224,10 @@ populate_popup_cb (
 	);
 
 	item = gtk_menu_item_new_with_label (
-		_ ("Keep Selection")
+		gedit_keep_selection_translate (
+			"Keep Selection",
+			"選択範囲だけ残す"
+		)
 	);
 
 	gtk_widget_set_sensitive (
